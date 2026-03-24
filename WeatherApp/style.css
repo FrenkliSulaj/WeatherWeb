@@ -1,0 +1,14 @@
+body {
+  background: linear-gradient(to right, #4facfe, #00f2fe);
+  font-family: Arial, sans-serif;
+}
+
+.card {
+  border-radius: 15px;
+}
+
+#result img {
+  width: 100px;
+  height: 100px;
+  margin-bottom: 15px;
+}
